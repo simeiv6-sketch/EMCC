@@ -1,0 +1,133 @@
+export default function ElectromecanicaPage() {
+  return (
+    <div className="min-h-screen bg-gray-950 text-white font-sans">
+      
+      {/* Header */}
+      <header className="bg-gray-900 border-b border-gray-800 px-6 py-4 flex justify-between items-center">
+        <h1 className="text-2xl font-bold tracking-wide">
+          Electromecánica y Control
+        </h1>
+
+        <nav className="hidden md:flex gap-6 text-sm text-gray-300">
+          <a href="#inicio" className="hover:text-white">Inicio</a>
+          <a href="#nosotros" className="hover:text-white">Nosotros</a>
+          <a href="#servicios" className="hover:text-white">Servicios</a>
+          <a href="#contacto" className="hover:text-white">Contacto</a>
+        </nav>
+      </header>
+
+      {/* Hero */}
+      <section
+        id="inicio"
+        className="px-6 py-24 text-center bg-gradient-to-b from-gray-900 to-gray-950"
+      >
+        <h2 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+          Soluciones Electromecánicas
+          <br />
+          e Industriales
+        </h2>
+
+        <p className="max-w-2xl mx-auto text-gray-300 text-lg mb-8">
+          Especialistas en electromecánica, control industrial e instalaciones
+          eléctricas en Culiacán, Sinaloa.
+        </p>
+
+        <button className="bg-blue-600 hover:bg-blue-700 transition px-8 py-3 rounded-2xl font-semibold shadow-lg">
+          Solicitar Cotización
+        </button>
+      </section>
+
+      {/* Nosotros */}
+      <section id="nosotros" className="px-6 py-20 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-10 items-center">
+          
+          <div>
+            <h3 className="text-4xl font-bold mb-6">
+              ¿Quiénes somos?
+            </h3>
+
+            <p className="text-gray-300 leading-8 text-lg">
+              Electromecánica y Control de Culiacán es una empresa enfocada en
+              brindar soluciones eficientes en el área eléctrica,
+              electromecánica y de control industrial, ofreciendo atención
+              profesional y calidad en cada proyecto.
+            </p>
+          </div>
+
+          <div className="bg-gray-900 rounded-3xl p-10 border border-gray-800 shadow-xl">
+            <h4 className="text-2xl font-semibold mb-4">
+              Nuestros valores
+            </h4>
+
+            <ul className="space-y-3 text-gray-300">
+              <li>• Responsabilidad</li>
+              <li>• Compromiso</li>
+              <li>• Calidad</li>
+              <li>• Innovación</li>
+              <li>• Profesionalismo</li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      {/* Servicios */}
+      <section id="servicios" className="bg-gray-900 py-20 px-6">
+        <div className="max-w-6xl mx-auto text-center">
+          
+          <h3 className="text-4xl font-bold mb-12">
+            Nuestros Servicios
+          </h3>
+
+          <div className="grid md:grid-cols-3 gap-8">
+
+            {[
+              "Instalaciones eléctricas",
+              "Control industrial",
+              "Automatización",
+              "Mantenimiento industrial",
+              "Tableros eléctricos",
+              "Servicios electromecánicos",
+            ].map((service) => (
+              <div
+                key={service}
+                className="bg-gray-950 border border-gray-800 rounded-3xl p-8 hover:scale-105 transition"
+              >
+                <h4 className="text-xl font-semibold">
+                  {service}
+                </h4>
+              </div>
+            ))}
+
+          </div>
+        </div>
+      </section>
+
+      {/* Contacto */}
+      <section id="contacto" className="px-6 py-20 text-center">
+        
+        <h3 className="text-4xl font-bold mb-6">
+          Contacto
+        </h3>
+
+        <p className="text-gray-300 mb-2">
+          Culiacán, Sinaloa · Sector Nakayama
+        </p>
+
+        <p className="text-gray-300 mb-8">
+          Atención profesional para proyectos industriales y comerciales.
+        </p>
+
+        <button className="bg-green-600 hover:bg-green-700 transition px-8 py-3 rounded-2xl font-semibold shadow-lg">
+          Contactar por WhatsApp
+        </button>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-gray-800 py-6 text-center text-gray-500 text-sm">
+        © Electromecánica y Control de Culiacán
+      </footer>
+
+    </div>
+  );
+}
